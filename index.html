@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Terminal Financiera Pro | Corporativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <main class="main-content">
+            <iframe src="https://s.tradingview.com/widgetembed/?frameElementId=tradingview_76d4d&symbol=FOREXCOM%3ASPX500&interval=D&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f1f3f6&studies=%5B%5D&theme=dark&style=1&timezone=America%2FLima&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=es" frameborder="0" allowFullScreen="true"></iframe>
+        </main>
+
+        <aside class="sidebar-right">
+            <div class="widget-title">NOTICIAS DE IMPACTO</div>
+            <div id="noticias-columna" class="news-column-container"></div>
+        </aside>
+
+        <footer class="indices-ticker">
+            <div class="tradingview-widget-container">
+                <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+                {
+                    "symbols": [
+                        {"proName": "FX_IDC:USDPEN", "title": "DÓLAR / SOL"},
+                        {"proName": "FOREXCOM:SPX500", "title": "S&P 500"},
+                        {"proName": "NASDAQ:IXIC", "title": "NASDAQ 100"},
+                        {"proName": "TVC:GOLD", "title": "ORO"},
+                        {"proName": "CAPITALCOM:COPPER", "title": "COBRE"},
+                        {"proName": "TVC:USOIL", "title": "PETRÓLEO WTI"},
+                        {"proName": "BINANCE:BTCUSDT", "title": "BITCOIN"},
+                        {"proName": "NASDAQ:NVDA", "title": "NVIDIA"}
+                    ],
+                    "showSymbolLogo": true, "colorTheme": "dark", "isTransparent": true, "displayMode": "adaptive", "locale": "es"
+                }
+                </script>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
